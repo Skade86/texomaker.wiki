@@ -1,2 +1,1 @@
-[[images/TeXoMaker.png]] 
-# Welcome to the texomaker wiki
+# Welcome to the TeXoMaker wiki
