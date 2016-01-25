@@ -12,6 +12,8 @@ Exécutables LaTeX
 Cliquer sur `Réglages généraux` pour vérifier si TeXoMaker a bien trouvé
 l’emplacement des exécutables LaTeX.
 
+<img src="images/texomaker-1.png" width="200">
+
 ![Images](images/texomaker-1.png)
 
 Si le programme a trouvé les exécutables (ce qui doit être le cas avec
