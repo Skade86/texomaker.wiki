@@ -1,7 +1,80 @@
-Qu'est-ce que TeXoMaker ?
+
+
+<img src="images/TeXoMaker.png" width="100"> Qu'est-ce que TeXoMaker ?
 ==============
 
+TeXoMaker est un logiciel à destination des enseignants qui utilisent LaTeX : TeXoMaker permet de gérer des bases d'exercices sous LaTeX, en les classant grâce à des métadonnées (type "Chapitre", "Année", "Niveau", ....). Il permet aussi de créer des feuilles d'exercices à partir d'exercices choisis dans la base.
 
+<img src="images/texomaker-11.png" width="600">
+
+TeXoMaker est multiplateforme et fonctionne aussi bien sous Mac OSX que sous Windows ou Linux.
+
+Pour l'installer, accéder à la section [téléchargements](https://github.com/Domlol/texomaker/releases).
+
+Installation
+============
+
+Dans tout les cas, noter que TeXoMaker est pour être utilisé avec LaTeX et qu'une distribution LaTeX doit être présente.
+
+Nous recommandons fortement l'utilisation de TeXLive qui existe pour Windows, Linux et Mac.
+
+Installation sous Windows
+-----------------------
+
+Téléchargez l'installateur, et double-cliquez dessus !
+
+Installation sous Mac
+-----------------------
+
+Téléchargez l'image disque au format dmg.
+
+Ouvrez-là et déplacez l'application dans le répertoire Applications.
+
+Installation sous Linux
+-----------------------
+
+Il n'existe pas encore de paquet prêt à installer.
+
+### Systèmes basés sur Debian (Ubuntu, ...)
+```
+apt-get install libpoppler-qt5-dev qt5-default libquazip0-dev g++
+```
+
+Dans le répertoire de texomaker :
+
+```
+qmake
+make
+```
+
+L'exécutable est dans le répertoire bin
+
+### Sous Fedora
+```
+yum install poppler-qt5-devel qt5-qtbase quazip-devel
+```
+
+Dans le répertoire de texomaker :
+
+```
+qmake-qt5
+make
+```
+
+L'exécutable est dans le répertoire bin
+
+### Sous Mageia
+
+```
+urpmi poppler-qt5-devel quazip-devel lib64qt5network-devel lib64qt5widgets-devel 
+```
+
+puis dans le répertoire des sources de texomaker: 
+
+```
+/usr/lib64/qt5/bin/qmake 
+make
+```
 
 Créer une base
 ==============
