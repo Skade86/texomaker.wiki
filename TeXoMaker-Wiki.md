@@ -14,7 +14,7 @@ Pour l'installer, accéder à la section [téléchargements](https://github.com/
 Installation
 ============
 
-Dans tout les cas, noter que TeXoMaker est pour être utilisé avec LaTeX et qu'une distribution LaTeX doit être présente.
+Dans tout les cas, noter que TeXoMaker est fait pour être utilisé avec LaTeX et qu'une distribution LaTeX doit être présente.
 
 Nous recommandons fortement l'utilisation de TeXLive qui existe pour Windows, Linux et Mac.
 
