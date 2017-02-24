@@ -32,10 +32,50 @@ Ouvrez-là et déplacez l'application dans le répertoire Applications.
 
 Installation sous Linux
 -----------------------
+### Sous Ubuntu (16.04)
 
-Il n'existe pas encore de paquet prêt à installer.
+Il existe désormais un ppa qui permet l'installation de TeXoMaker avec apt-get, aptitude ou votre application de gestion des logiciels habituelle.
 
-### Systèmes basés sur Debian (Ubuntu, ...)
+Pour ajouter le ppa à vos sources : 
+
+Sois en ligne de commande avec :
+
+```
+sudo add-apt-repository ppa:gwenael-m/freebyte
+sudo apt-get update
+```
+
+puis 
+
+```
+sudo apt-get install texomaker
+```
+
+Sois en mode graphique en lançant "Logiciels et mises à jour" :
+
+<img src="images/texomaker-12.png" width="400">
+
+Choisir "Autres logiciels" puis le bouton "Ajouter...", et entrer 
+```
+ppa:gwenael-m/freebyte
+```
+
+<img src="images/texomaker-13.png" width="600">
+
+Vérifier que le dépôt a bien été ajouté :
+
+<img src="images/texomaker-14.png" width="600">
+
+Après une mise à jour de la liste des logiciels, TeXoMaker est prêt à être installé.
+
+
+### Compilation à partir des sources
+
+Commencer par télécharger l'archive des sources sur la page des [téléchargements](https://github.com/Domlol/texomaker/releases).
+
+Décompresser l'archive. La suite dépend de la distribution : 
+
+#### Systèmes basés sur Debian (Ubuntu, ...)
 ```
 apt-get install libpoppler-qt5-dev qt5-default g++
 ```
@@ -49,7 +89,7 @@ make
 
 L'exécutable est dans le répertoire bin
 
-### Sous Fedora
+#### Sous Fedora
 ```
 yum install poppler-qt5-devel qt5-qtbase
 ```
@@ -63,7 +103,7 @@ make
 
 L'exécutable est dans le répertoire bin
 
-### Sous Mageia
+#### Sous Mageia
 
 ```
 urpmi poppler-qt5-devel lib64qt5network-devel lib64qt5widgets-devel 
